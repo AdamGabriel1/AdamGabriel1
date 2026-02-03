@@ -4,41 +4,91 @@
 
 <img src="./assets/tux.jpg" width="120" style="border-radius: 50%; margin: 20px 0;" />
 
-# 🐧 FullStack Developer & Linux Enthusiast
+# 🐧 Desenvolvedor FullStack & Entusiasta Linux
 
-**`Building the future, one commit at a time`**
+**`Construindo o futuro, um commit de cada vez`**
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Hello,+World!+👋;Welcome+to+my+GitHub+Profile!;I+love+Linux+and+Open+Source;FullStack+Development+is+my+passion;Let's+build+something+amazing+together!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Olá,+Mundo!+👋;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+Código+Aberto;Desenvolvimento+FullStack+é+minha+paixão;I+use+Arch,+btw!+🐧;Vamos+construir+algo+incrível+juntos!)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🚀 Sobre Mim
 
 ```bash
 $ whoami
-> FullStack Developer passionate about Linux and open-source technologies
+> Adam Gabriel - Desenvolvedor FullStack & Técnico em Informática
+
+$ echo $AGE
+> 0b00010010 # 18 anos em binário! 💻
 
 $ uname -a
-> Linux developer 6.7.0-generic #1 SMP x86_64 GNU/Linux
+> Linux cachyos 6.12.0-zen1-1-zen #1 ZEN SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
 
 $ echo $SHELL
 > /bin/bash
 
 $ cat /etc/os-release | grep PRETTY_NAME
-> PRETTY_NAME="Arch Linux" # or your preferred distro!
+> PRETTY_NAME="CachyOS" # I use Arch, btw! 🐧
 ```
 
-- 🔭 **Currently working on:** Scalable web applications and microservices
-- 🌱 **Learning:** Advanced Linux kernel internals & Cloud Native technologies
-- 💬 **Ask me about:** Linux, Docker, Backend Architecture, or anything tech!
-- ⚡ **Fun fact:** I automate everything with Bash scripts
-- 🐧 **Distro:** Proud Linux user since day one
+- 🔭 **Atualmente trabalhando em:** Aplicações web escaláveis e microsserviços
+- 🌱 **Aprendendo:** Internais avançados do kernel Linux & tecnologias Cloud Native
+- 🎓 **Formação:** Técnico em Informática
+- 💬 **Pergunte-me sobre:** Linux, Docker, Arquitetura Backend, ou qualquer coisa tech!
+- ⚡ **Curiosidade:** Eu automatizo tudo com scripts Bash
+- 🐧 **Distro Atual:** CachyOS (Arch-based) - I use Arch, btw!
 
 ---
 
-## 🛠️ Tech Stack
+## 🐧 Jornada Linux: Distros que já usei
+
+### 🏆 **Favoritas (Top Tier)**
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![BigLinux](https://img.shields.io/badge/BigLinux-FF6B6B?style=for-the-badge&logo=linux&logoColor=white)
+![Arco Linux](https://img.shields.io/badge/Arco%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
+![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+
+> **Por que Arch Linux?** Adoro a filosofia **DIY (Do It Yourself)** e **KISS (Keep It Simple, Stupid)**. O controle total sobre o sistema é libertador!
+
+### ⭐ **Gosto muito**
+![Garuda Linux](https://img.shields.io/badge/Garuda%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![Zorin OS](https://img.shields.io/badge/Zorin%20OS-15A6F0?style=for-the-badge&logo=zorin&logoColor=white)
+![Pop!_OS](https://img.shields.io/badge/Pop!_OS-48B9C7?style=for-the-badge&logo=popos&logoColor=white)
+![Bluefin](https://img.shields.io/badge/Bluefin-0056D2?style=for-the-badge&logo=fedora&logoColor=white)
+
+### 📋 **Todas as distros que já experimentei:**
+
+**🎯 Arch-based:**
+- Arch Linux (❤️ a filosofia DIY/KISS)
+- Manjaro
+- BigLinux (❤️)
+- EndeavourOS
+- Arco Linux (❤️)
+- Garuda Linux (⭐)
+
+**🎯 Debian/Ubuntu-based:**
+- ZorinOS (⭐)
+- Linux Mint (❤️)
+- Pop!_OS (⭐)
+
+**🎯 Fedora & Atomic:**
+- Fedora Workstation (❤️)
+- Nobara
+- **Universal Blue (UBlue) Images:**
+  - Bazzite (🎮 gaming)
+  - Aurora
+  - Bluefin (⭐)
+
+**❄️ NixOS:**
+- NixOS (❤️ reproducible builds!)
+
+---
+
+## 🛠️ Stack Tecnológico
 
 ### 🎨 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -63,7 +113,7 @@ $ cat /etc/os-release | grep PRETTY_NAME
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 🐳 DevOps & Tools
+### 🐳 DevOps & Ferramentas
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
@@ -74,7 +124,7 @@ $ cat /etc/os-release | grep PRETTY_NAME
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Estatísticas GitHub
 
 <div align="center">
   
@@ -86,31 +136,39 @@ $ cat /etc/os-release | grep PRETTY_NAME
 
 ---
 
-## 🐧 Linux Setup
+## 🐧 Meu Setup Linux
 
 ```bash
-# My development environment
-OS: Arch Linux / Ubuntu / Fedora (choose your favorite!)
-Shell: Bash / Zsh with Oh-My-Zsh
+# 🖥️ Ambiente de Desenvolvimento
+OS: CachyOS (Arch Linux-based)
+Kernel: Linux Zen (otimizado para desktop)
+Shell: Bash + Zsh com Oh-My-Zsh
 Editor: Neovim / VS Code
 Terminal: Alacritty / Kitty
-WM: i3 / Sway / GNOME (Wayland)
+WM: KDE Plasma / Hyprland (Wayland)
 
-# Daily tools
-- Docker & Podman for containerization
-- Tmux for terminal multiplexing
-- Git for version control
-- Make & CMake for building
+# 🛠️ Ferramentas Diárias
+- Docker & Podman para containerização
+- Tmux para multiplexação de terminal
+- Git para controle de versão
+- Paru/Yay (AUR helpers)
+- Make & CMake para builds
+
+# 🎨 Customização
+- Tema: Dracula / Catppuccin
+- Ícones: Papirus / Tela-circle
+- Fonte: JetBrains Mono Nerd Font
 ```
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Conecte-se Comigo
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/seu-perfil](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adamgabriel289@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdamGabriel1)
 
 </div>
 
@@ -118,7 +176,7 @@ WM: i3 / Sway / GNOME (Wayland)
 
 <div align="center">
 
-### 💻 "Talk is cheap. Show me the code." - Linus Torvalds
+### 💻 "Falar é fácil. Me mostre o código." - Linus Torvalds
 
 ![Snake animation](https://github.com/AdamGabriel1/AdamGabriel1/blob/output/github-contribution-grid-snake.svg)
 
@@ -130,6 +188,8 @@ WM: i3 / Sway / GNOME (Wayland)
   
 ![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=00FF00&style=flat-square)
   
-⭐ **Star my repos if you find them useful!** ⭐
+⭐ **Dê uma estrela nos meus repositórios se achá-los úteis!** ⭐
 
 </div>
+
+🌐 **Idioma/Language:** [🇧🇷 Português](./README.md) | [🇺🇸 English](./README_EN.md)
