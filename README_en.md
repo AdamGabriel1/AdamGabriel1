@@ -92,8 +92,8 @@ I study **programming languages and compilers**, **security** and **Cloud Native
 
 ### 🗄️ Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ### 🐳 DevOps & Tools
@@ -117,6 +117,8 @@ I study **programming languages and compilers**, **security** and **Cloud Native
 | [**aether-core**](https://github.com/AdamGabriel1/aether-core) | C core with a stable ABI and bindings for 8 languages | C · CMake |
 | [**StockFlow**](https://github.com/AdamGabriel1/StockFlow) | REST API for inventory and sales with auth, PDF reports and Docker Compose | FastAPI · SQLite |
 | [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Website for trainings, tournaments and rankings of the Underground clan | React · Vite · Drizzle |
+| [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | Android notes app, built for a mobile programming course | Kotlin · Android |
+| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catalog of 365 DIO certificates, with an extraction script and a Next.js site | Next.js · Python · SQLite |
 | [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio with projects, resume and certificates | Next.js · TypeScript · Tailwind |
 
 ---
