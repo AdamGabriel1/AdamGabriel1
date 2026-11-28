@@ -123,6 +123,11 @@ Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud 
 | [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | App Android de notas, feito na disciplina de Programação para Dispositivos Móveis | Kotlin · Android |
 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catálogo de 365 certificados da DIO, com script de extração e site em Next.js | Next.js · Python · SQLite |
 | [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Portfólio pessoal com projetos, currículo e certificados | Next.js · TypeScript · Tailwind |
+| [**facet**](https://github.com/AdamGabriel1/facet) | Editor de texto para terminal (TUI) com dashboards por tipo de arquivo | Rust · ratatui |
+| [**rust-system-monitor**](https://github.com/AdamGabriel1/rust-system-monitor) | Monitor de sistema com interface GTK4 e libadwaita | Rust · GTK4 |
+| [**api-forge**](https://github.com/AdamGabriel1/api-forge) | CLI que gera a estrutura de backends a partir de templates, com TUI | Go · Bubble Tea |
+| [**devsync**](https://github.com/AdamGabriel1/devsync) | Versiona e sincroniza dotfiles entre máquinas, com perfis e backup criptografado | Go |
+| [**envguard**](https://github.com/AdamGabriel1/envguard) | Valida e protege variáveis de ambiente (arquivos `.env`) | Go |
 
 ---
 
