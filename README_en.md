@@ -4,11 +4,13 @@
 
 <img src="./assets/tux.jpg" width="120" style="border-radius: 50%; margin: 20px 0;" alt="Tux" />
 
-# 🐧 FullStack Developer & Linux Enthusiast
+# 🐧 Full Stack Developer & Linux Enthusiast
 
 **`Building the future, one commit at a time`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Hello,+World!+👋;Welcome+to+my+GitHub+Profile!;I+love+Linux+and+Open+Source;FullStack+Development+is+my+passion;I+use+Arch,+btw!+🐧;Let's+build+something+amazing+together!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Hello,+World!+👋;Welcome+to+my+GitHub+profile!;I+love+Linux+and+Open+Source;Full+Stack+development+is+my+passion;I+use+Arch,+btw!+🐧;Let's+build+something+amazing+together!)](https://git.io/typing-svg)
+
+[🇧🇷 Versão em português](./README.md)
 
 </div>
 
@@ -16,52 +18,30 @@
 
 ## 🚀 Hi, I'm Adam
 
-**FullStack Developer** focused on **Node.js, Go, and Linux**.
-IT Technician, Arch Linux enthusiast, and Bash automation lover.
-Currently exploring **Linux kernel internals** and **Cloud Native** technologies.
+**Full Stack Developer** focused on **Python, TypeScript, Go and Linux**.
+IT technician, Arch Linux enthusiast, and a fan of automating things with scripts.
+I study **programming languages and compilers**, **security** and **Cloud Native**.
 
-- 🔭 **Working on:** Scalable web applications and microservices
-- 🌱 **Learning:** Advanced Linux kernel internals & Cloud Native technologies
-- 💬 **Ask me about:** Linux, Docker, Backend Architecture, or anything tech!
-- ⚡ **Fun fact:** I automate everything with Bash scripts
-- 🐧 **Current Distro:** CachyOS (Arch-based) — *I use Arch, btw!*
-
-<details>
-<summary>🐚 <strong>View profile as a terminal session</strong></summary>
-
-```bash
-$ whoami
-> Adam Gabriel - FullStack Developer & IT Technician
-
-$ echo $AGE
-> 0b00010010 # 18 years old in binary! 💻
-
-$ uname -a
-> Linux cachyos 6.12.0-zen1-1-zen #1 ZEN SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
-
-$ echo $SHELL
-> /bin/bash
-
-$ cat /etc/os-release | grep PRETTY_NAME
-> PRETTY_NAME="CachyOS" # I use Arch, btw! 🐧
-```
-
-</details>
+- 🔭 **Working on:** web applications, REST APIs and developer tooling
+- 🌱 **Learning:** compiler internals, Linux systems and DevSecOps practices
+- 💬 **Ask me about:** Linux, Docker, backend architecture, compilers, or anything tech
+- ⚡ **Fun fact:** I automate whatever is repetitive, usually with Bash or Python
 
 ---
 
 ## 🐧 Linux Journey
 
-### 🏆 Favorites (Top Tier)
+### 🏆 Favorites
 
 ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![CachyOS](https://img.shields.io/badge/CachyOS-08A1D9?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![BigLinux](https://img.shields.io/badge/BigLinux-FF6B6B?style=for-the-badge&logo=linux&logoColor=white)
 ![Arco Linux](https://img.shields.io/badge/Arco%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
 ![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
 
-> **Why Arch Linux?** I love the **DIY (Do It Yourself)** and **KISS (Keep It Simple, Stupid)** philosophy. Total control over the system is liberating!
+> **Why Arch Linux?** I like the **DIY (Do It Yourself)** and **KISS (Keep It Simple, Stupid)** philosophies. Full control over your system is liberating.
 
 ### ⭐ Really Like
 
@@ -71,11 +51,11 @@ $ cat /etc/os-release | grep PRETTY_NAME
 ![Bluefin](https://img.shields.io/badge/Bluefin-0056D2?style=for-the-badge&logo=fedora&logoColor=white)
 
 <details>
-<summary>📋 <strong>All distros I've tried</strong></summary>
+<summary>📋 <strong>Every distro I've tried</strong></summary>
 
-**🎯 Arch-based:** Arch Linux (❤️ DIY/KISS), Manjaro, BigLinux (❤️), EndeavourOS, Arco Linux (❤️), Garuda Linux (⭐)
+**🎯 Arch-based:** Arch Linux (❤️ DIY/KISS), Manjaro, BigLinux (❤️), EndeavourOS, Arco Linux (❤️), Garuda Linux (⭐), CachyOS (💻 current)
 
-**🎯 Debian/Ubuntu-based:** ZorinOS (⭐), Linux Mint (❤️), Pop!_OS (⭐)
+**🎯 Debian/Ubuntu-based:** Zorin OS (⭐), Linux Mint (❤️), Pop!_OS (⭐)
 
 **🎯 Fedora & Atomic:** Fedora Workstation (❤️), Nobara, Universal Blue — Bazzite (🎮), Aurora, Bluefin (⭐)
 
@@ -86,8 +66,6 @@ $ cat /etc/os-release | grep PRETTY_NAME
 ---
 
 ## 🛠️ Tech Stack
-
-> Organized by familiarity level. Badges reflect actual usage, not just interest.
 
 ### 🎨 Frontend
 
@@ -100,30 +78,46 @@ $ cat /etc/os-release | grep PRETTY_NAME
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
 
-### ⚙️ Backend
+### ⚙️ Backend & Systems Languages
 
 ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![LLVM](https://img.shields.io/badge/LLVM-262D3A?style=for-the-badge&logo=llvm&logoColor=white)
 
-### 🗄️ Database
+### 🗄️ Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ### 🐳 DevOps & Tools
 
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Lumina**](https://github.com/AdamGabriel1/Lumina) | Systems language with indentation-based syntax, static typing and an LLVM backend (510 tests) | Python · C · LLVM |
+| [**Forge**](https://github.com/AdamGabriel1/Forge) | Python linter and formatter with flow analysis and baselines for legacy projects | Rust · tree-sitter |
+| [**Flow**](https://github.com/AdamGabriel1/Flow) | Pipeline language that transpiles to Python, with unification-based type inference | Python |
+| [**aether-core**](https://github.com/AdamGabriel1/aether-core) | C core with a stable ABI and bindings for 8 languages | C · CMake |
+| [**StockFlow**](https://github.com/AdamGabriel1/StockFlow) | REST API for inventory and sales with auth, PDF reports and Docker Compose | FastAPI · SQLite |
+| [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Website for trainings, tournaments and rankings of the Underground clan | React · Vite · Drizzle |
+| [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio with projects, resume and certificates | Next.js · TypeScript · Tailwind |
 
 ---
 
@@ -149,47 +143,16 @@ $ cat /etc/os-release | grep PRETTY_NAME
 
 ---
 
-## 🐧 My Linux Setup
+## 🐧 My Setup
 
 ```bash
-# 🖥️ Development Environment
-OS: CachyOS (Arch Linux-based)
-Kernel: Linux Zen (desktop optimized)
-Shell: Bash + Zsh with Oh-My-Zsh
-Editor: Neovim / VS Code
-Terminal: Alacritty / Kitty
-WM: KDE Plasma / Hyprland (Wayland)
-
-# 🛠️ Daily Tools
-- Docker & Podman for containerization
-- Tmux for terminal multiplexing
-- Git for version control
-- Paru/Yay (AUR helpers)
-- Make & CMake for builds
-
-# 🎨 Customization
-- Theme: Dracula / Catppuccin
-- Icons: Papirus / Tela-circle
-- Font: JetBrains Mono Nerd Font
+OS:      CachyOS x86_64 (Arch-based)
+Kernel:  Linux 7.3 (cachyos)
+WM:      niri (Wayland)
+Shell:   zsh
+Theme:   adw-gtk3-dark · Cursor: capitaine
+Packages: pacman (AUR via paru/yay)
 ```
-
----
-
-## 📌 Featured Projects
-
-### 🔹 [portfolio](https://github.com/AdamGabriel1/portfolio)
-
-Personal portfolio built with **Next.js**, **TypeScript**, and **Tailwind CSS**.
-Goal was a fast, responsive site with native dark/light mode support.
-**Result:** Lighthouse 100/100 in performance and accessibility.
-
-### 🔹 [api-example](https://github.com/AdamGabriel1/api-example)
-
-Example REST API using **NestJS**, **PostgreSQL**, and **Docker Compose**.
-Demonstrates JWT authentication, data validation, and automatic Swagger docs.
-**Result:** Reusable template for new backend projects.
-
-> 💡 Replace the links and descriptions above with your actual projects.
 
 ---
 
@@ -199,7 +162,7 @@ Demonstrates JWT authentication, data validation, and automatic Swagger docs.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adamgabriel289@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdamGabriel1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black)](https://github.com/AdamGabriel1/portfolio)
 
 </div>
 
@@ -215,10 +178,8 @@ Demonstrates JWT authentication, data validation, and automatic Swagger docs.
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=00FF00&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=00FF00&style=flat-square&label=Profile+Views&color=00FF00)
 
-⭐ **Star my repos if you find them useful!** ⭐
+⭐ **Star my repositories if you find them useful!** ⭐
 
 </div>
-
-🌐 **Idioma/Language:** [🇧🇷 Português](./README.md) | [🇺🇸 English](./README.en.md)
