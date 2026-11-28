@@ -23,7 +23,8 @@ Técnico em Informática, entusiasta de Arch Linux e de automação com scripts.
 Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud Native**.
 
 - 🔭 **Trabalhando em:** aplicações web, APIs REST e ferramentas de desenvolvimento
-- 🌱 **Aprendendo:** internals de compiladores, sistemas Linux e práticas de DevSecOps
+- 🌱 **Aprendendo:** Rust, Lua, internals de compiladores, sistemas Linux e práticas de DevSecOps
+- 🖥️ **Gosto de:** Next.js para fullstack, Go para backend e interfaces de terminal (TUI), e C#
 - 💬 **Pergunte-me sobre:** Linux, Docker, arquitetura backend, compiladores ou qualquer coisa tech
 - ⚡ **Curiosidade:** automatizo o que for repetitivo, geralmente com Bash ou Python
 
@@ -84,9 +85,11 @@ Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Bubble Tea](https://img.shields.io/badge/Bubble%20Tea-FF75B5?style=for-the-badge&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![LLVM](https://img.shields.io/badge/LLVM-262D3A?style=for-the-badge&logo=llvm&logoColor=white)
 
