@@ -150,7 +150,7 @@ I grouped small projects into themed repositories. Each folder keeps its own cod
 
 ## 🚀 Featured projects
 
-My GitHub showcase now revolves around **4 repositories** (profile, blog, portfolio and research microsite), with `projeto-nix`, `portfolio-dio` and `portfolio-completo` as supporting repos.
+These are the projects currently online. The rest are in [Monorepos](#-monorepos) and in *Other repositories*, just below.
 
 | Project | What it is | Stack |
 |---|---|---|

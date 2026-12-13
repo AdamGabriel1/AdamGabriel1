@@ -150,7 +150,7 @@ Agrupei projetos pequenos em repositórios temáticos. Cada pasta mantém seu c�
 
 ## 🚀 Projetos em destaque
 
-A vitrine do meu GitHub hoje gira em torno de **4 repositórios** (perfil, blog, portfólio e microsite da pesquisa), com o `projeto-nix`, o `portfolio-dio` e o `portfolio-completo` como repos de apoio.
+Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-monorepos) e em *Outros repositórios*, logo abaixo.
 
 | Projeto | O que é | Stack |
 |---|---|---|
