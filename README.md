@@ -174,6 +174,38 @@ A vitrine do meu GitHub hoje gira em torno de **4 repositórios** (perfil, blog,
 
 ---
 
+## 🧪 Linguagem OFS (Obsidian Fault Script)
+
+Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibliotecas, verificadores e ferramentas de teste.
+
+| Repositório | O que é |
+|---|---|
+| [**ofs-libs**](https://github.com/AdamGabriel1/ofs-libs) | Bibliotecas comunitárias, distribuídas pelo gerenciador Quarry |
+| [**ofsplay**](https://github.com/AdamGabriel1/ofsplay) | Projeto da linguagem OFS (Apache-2.0) |
+| [**ofs-verify**](https://github.com/AdamGabriel1/ofs-verify) | Runner que executa as suítes de todos os projetos OFS e gera relatório |
+| [**ofs-language**](https://github.com/AdamGabriel1/ofs-language) | Grammar TextMate com testes e amostras |
+| [**ofs-ide-bundle**](https://github.com/AdamGabriel1/ofs-ide-bundle) | Extensão OFS para VS Code e VSCodium |
+| [**py2ofs**](https://github.com/AdamGabriel1/py2ofs) | Tradutor de Python para OFS |
+
+<details>
+<summary>📦 <strong>Todos os repositórios OFS</strong></summary>
+
+[ofs-sandbox](https://github.com/AdamGabriel1/ofs-sandbox) — executor isolado com limites de tempo, memória e rede ·
+[ofs-release-check](https://github.com/AdamGabriel1/ofs-release-check) — verificador de release ·
+[ofs-proptest-shrink](https://github.com/AdamGabriel1/ofs-proptest-shrink) — property testing com shrink ·
+[ofs-logging](https://github.com/AdamGabriel1/ofs-logging) — logging estruturado ·
+[ofs-workbench](https://github.com/AdamGabriel1/ofs-workbench) — benchmark, editor no navegador e motor 2D ·
+[ofsweb](https://github.com/AdamGabriel1/ofsweb) — microframework HTTP ·
+[ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-rosetta-solutions) — soluções de exercícios Rosetta Code ·
+[ofsbench](https://github.com/AdamGabriel1/ofsbench) — projeto da linguagem OFS ·
+[ofsdap](https://github.com/AdamGabriel1/ofsdap) — projeto da linguagem OFS ·
+[lumina-parser](https://github.com/AdamGabriel1/lumina-parser) — parser da linguagem Lumina, escrito em OFS ·
+[lumina-lex-vm](https://github.com/AdamGabriel1/lumina-lex-vm) — lexer do Lumina e VM de pilha, em OFS
+
+</details>
+
+---
+
 ## 📊 Estatísticas GitHub
 
 <div align="center">
