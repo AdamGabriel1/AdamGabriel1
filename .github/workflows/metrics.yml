@@ -55,17 +55,6 @@ jobs:
           plugin_achievements_limit: 0
 
           filename: profile/metrics.svg
-          output_action: none
-
-      - name: Commit and push
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain)" ]; then
-            git add profile/metrics.svg
-            git commit -m "📊 Update metrics"
-            git pull --rebase
-            git push
-          else
-            echo "No changes to commit."
-          fi
+          output_action: commit
+          committer_token: ${{ github.token }}
+          committer_branch: main
