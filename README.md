@@ -8,7 +8,7 @@
 
 **`Construindo o futuro, um commit de cada vez`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Olá,+Mundo!+👋;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+Código+Aberto;Desenvolvimento+FullStack+é+minha+paixão;I+use+Arch,+btw!+🐧;Vamos+construir+algo+incrível+juntos!)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;I+use+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
 
 **Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-completo/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
 
