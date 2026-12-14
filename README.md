@@ -8,7 +8,7 @@
 
 **`Construindo o futuro, um commit de cada vez`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;I+use+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
 
 **Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-completo/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
 
@@ -161,7 +161,7 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 | [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | Portfólio e catálogo de 641 certificados; hospeda os PDFs linkados pelo portfólio | HTML · CSS · JS |
 
 <details>
-<summary>📦 <strong>Outros repositórios</strong> (fora da vitrine, mas vivos)</summary>
+<summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
 
 [Lumina](https://github.com/AdamGabriel1/Lumina) — linguagem de sistemas com backend LLVM ·
 [Forge](https://github.com/AdamGabriel1/Forge) — linter/formatter para Python ·
@@ -246,10 +246,6 @@ Pacotes: pacman (AUR com paru/yay)
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adamgabriel289@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0A84FF?style=for-the-badge&logo=vercel&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
-[![Blog](https://img.shields.io/badge/Blog-FE4A49?style=for-the-badge&logo=rss&logoColor=white)](https://adamgabriel1.github.io/blog/)
-[![Pesquisa](https://img.shields.io/badge/Microsite_da_Pesquisa-5277C3?style=for-the-badge&logo=nixos&logoColor=white)](https://adamgabriel1.github.io/projeto-nix-showcase/)
 
 </div>
 

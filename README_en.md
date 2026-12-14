@@ -161,7 +161,7 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 | [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | Portfolio and catalog of 641 certificates; hosts the PDFs linked by the portfolio | HTML · CSS · JS |
 
 <details>
-<summary>📦 <strong>Other repositories</strong> (off the showcase, but alive)</summary>
+<summary>📦 <strong>Other repositories</strong> (beyond the showcase)</summary>
 
 [Lumina](https://github.com/AdamGabriel1/Lumina) — systems language with an LLVM backend ·
 [Forge](https://github.com/AdamGabriel1/Forge) — Python linter/formatter ·
@@ -246,10 +246,6 @@ Packages: pacman (AUR with paru/yay)
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adamgabriel289@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A84FF?style=for-the-badge&logo=vercel&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
-[![Blog](https://img.shields.io/badge/Blog-FE4A49?style=for-the-badge&logo=rss&logoColor=white)](https://adamgabriel1.github.io/blog/)
-[![Research](https://img.shields.io/badge/Research_Microsite-5277C3?style=for-the-badge&logo=nixos&logoColor=white)](https://adamgabriel1.github.io/projeto-nix-showcase/)
 
 </div>
 
