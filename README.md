@@ -174,7 +174,7 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 | PRJ-003 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | `ACTIVE` | Microsite da pesquisa (PCCT): contexto, metodologia, resultados e PDF | HTML · CSS · JS · SVG |
 | PRJ-004 | [**blog**](https://adamgabriel1.github.io/blog/) | `ACTIVE` | Blog estático sobre IaC, NixOS e DevOps na educação | HTML · CSS · JS |
 | PRJ-005 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | `ACTIVE` | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
-| PRJ-006 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | `ACTIVE` | Instância do template do portfólio, focada nos 365 certificados da DIO | HTML · CSS · JS |
+| PRJ-006 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | `ACTIVE` | Site Next.js com os 365 certificados da DIO e os projetos das trilhas | Next.js · TypeScript |
 | PRJ-007 | [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | `ACTIVE` | Portfólio e catálogo de 641 certificados; hospeda os PDFs linkados | HTML · CSS · JS |
 
 <details>
@@ -193,7 +193,7 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 
 ### `> ofs --ecosistema`
 
-Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibliotecas, verificadores e ferramentas de teste.
+Contribuo com a linguagem **OFS** (Obsidian Fault Script) e desenvolvo projetos no ecossistema em volta dela: runtime, IDE, bibliotecas, verificadores e ferramentas de teste.
 
 | Repositório | O que é |
 |---|---|
@@ -250,7 +250,7 @@ Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibl
 
 ```bash
 OS:      CachyOS x86_64 (base Arch)
-Kernel:  Linux 7.3 (cachyos)
+Kernel:  Linux (CachyOS)
 WM:      niri (Wayland)
 Shell:   zsh
 Tema:    adw-gtk3-dark · Cursor: capitaine

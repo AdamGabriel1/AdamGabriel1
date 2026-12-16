@@ -157,7 +157,7 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | Research microsite (PCCT): context, methodology, results with charts and PDF | HTML · CSS · JS · SVG |
 | [**blog**](https://adamgabriel1.github.io/blog/) | Static blog on IaC, NixOS and DevOps in education, faithful to the PCCT | HTML · CSS · JS |
 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | NixOS + Flakes lab infrastructure (PCCT Appendix A) | NixOS · Nix · Bash |
-| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Portfolio template instance focused on the 365 DIO certificates | HTML · CSS · JS |
+| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Next.js site with the 365 DIO certificates and the trail projects | Next.js · TypeScript |
 | [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | Portfolio and catalog of 641 certificates; hosts the PDFs linked by the portfolio | HTML · CSS · JS |
 
 <details>
@@ -176,7 +176,7 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 
 ## 🧪 OFS Language (Obsidian Fault Script)
 
-I develop the **OFS** language and the ecosystem around it: runtime, IDE, libraries, verifiers and test tooling.
+I contribute to the **OFS** language (Obsidian Fault Script) and build projects in the ecosystem around it: runtime, IDE, libraries, verifiers and test tooling.
 
 | Repository | What it is |
 |---|---|
@@ -232,7 +232,7 @@ I develop the **OFS** language and the ecosystem around it: runtime, IDE, librar
 
 ```bash
 OS:      CachyOS x86_64 (Arch based)
-Kernel:  Linux 7.3 (cachyos)
+Kernel:  Linux (CachyOS)
 WM:      niri (Wayland)
 Shell:   zsh
 Theme:   adw-gtk3-dark · Cursor: capitaine
