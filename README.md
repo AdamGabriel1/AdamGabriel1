@@ -10,7 +10,20 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=58A6FF&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
 
-**Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-2026/) · [Central OFS](https://adamgabriel1.github.io/ofs-central/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
+<p>
+  <a href="#-olá-sou-adam">👤 Sobre</a> ·
+  <a href="#-pesquisa-em-destaque">🔬 Pesquisa</a> ·
+  <a href="#-jornada-linux">🐧 Linux</a> ·
+  <a href="#️-stack-tecnológico">🛠️ Stack</a> ·
+  <a href="#-linguagem-ofs-obsidian-fault-script">🧪 OFS</a> ·
+  <a href="#-projetos-em-destaque">🚀 Projetos</a> ·
+  <a href="#-conecte-se-comigo">🌐 Contato</a>
+</p>
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
+[![Central OFS](https://img.shields.io/badge/Central_OFS-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/ofs-central/)
+[![Blog](https://img.shields.io/badge/Blog-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/blog/)
+[![Certificados](https://img.shields.io/badge/Certificados-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
 
 [🇺🇸 English version](./README_en.md)
 
@@ -24,11 +37,13 @@
 Técnico em Informática pelo **IFAM Campus Maués**, entusiasta de Arch Linux e de automação com scripts.
 Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud Native**.
 
-- 🔭 **Trabalhando em:** aplicações web, APIs REST e ferramentas de desenvolvimento
-- 🌱 **Aprendendo:** Rust, Lua, internals de compiladores, sistemas Linux e práticas de DevSecOps
-- 🖥️ **Gosto de:** Next.js para fullstack, Go para backend e interfaces de terminal (TUI), e C#
-- 💬 **Pergunte-me sobre:** Linux, NixOS, Docker, arquitetura backend, compiladores ou qualquer coisa tech
-- ⚡ **Curiosidade:** automatizo o que for repetitivo, geralmente com Bash ou Python
+```bash
+$ whoami --trabalhando-em   # aplicações web, APIs REST e ferramentas de dev
+$ cat aprendendo.txt        # Rust, Lua, internals de compiladores, Linux, DevSecOps
+$ cat gosto-de.txt          # Next.js (fullstack), Go (backend/TUI), C#
+$ ./pergunte-me --sobre     # Linux, NixOS, Docker, arquitetura backend, compiladores
+$ crontab -l                # automatizo o que for repetitivo (Bash/Python)
+```
 
 ---
 
@@ -249,6 +264,7 @@ Pacotes: pacman (AUR com paru/yay)
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
 
 </div>
 
