@@ -8,7 +8,7 @@
 
 **`Construindo o futuro, um commit de cada vez`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=58A6FF&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00F0FF&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
 
 <p>
   <a href="#-olá-sou-adam">👤 Sobre</a> ·
@@ -20,10 +20,10 @@
   <a href="#-conecte-se-comigo">🌐 Contato</a>
 </p>
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
-[![Central OFS](https://img.shields.io/badge/Central_OFS-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/ofs-central/)
-[![Blog](https://img.shields.io/badge/Blog-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/blog/)
-[![Certificados](https://img.shields.io/badge/Certificados-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
+[![Central OFS](https://img.shields.io/badge/Central_OFS-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/ofs-central/)
+[![Blog](https://img.shields.io/badge/Blog-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/blog/)
+[![Certificados](https://img.shields.io/badge/Certificados-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
 
 [🇺🇸 English version](./README_en.md)
 
@@ -31,7 +31,7 @@
 
 ---
 
-## 🚀 Olá, sou Adam
+### `> whoami`
 
 **Desenvolvedor Full Stack** com foco em **Python, TypeScript, Go e Linux**.
 Técnico em Informática pelo **IFAM Campus Maués**, entusiasta de Arch Linux e de automação com scripts.
@@ -47,7 +47,7 @@ $ crontab -l                # automatizo o que for repetitivo (Bash/Python)
 
 ---
 
-## 🔬 Pesquisa em destaque
+### `> cat /pesquisa/pcct.txt`
 
 **Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes**
 (PCCT — Técnico em Informática de Nível Médio na Forma Integrada, IFAM Campus Maués, 2025)
@@ -62,7 +62,7 @@ $ crontab -l                # automatizo o que for repetitivo (Bash/Python)
 
 ---
 
-## 🐧 Jornada Linux
+### `> ls /distros`
 
 ### 🏆 Favoritas
 
@@ -98,7 +98,7 @@ $ crontab -l                # automatizo o que for repetitivo (Bash/Python)
 
 ---
 
-## 🛠️ Stack Tecnológico
+### `> stack --list`
 
 ### 🎨 Frontend
 
@@ -152,7 +152,7 @@ $ crontab -l                # automatizo o que for repetitivo (Bash/Python)
 
 ---
 
-## 📦 Monorepos
+### `> ls -la /monorepos`
 
 Agrupei projetos pequenos em repositórios temáticos. Cada pasta mantém seu código e seu histórico.
 
@@ -163,19 +163,19 @@ Agrupei projetos pequenos em repositórios temáticos. Cada pasta mantém seu c�
 | [**go-web-services**](https://github.com/AdamGabriel1/go-web-services) | 5 serviços em Go: gateway de API, encurtador de URLs, marketplace local, gerador de backends e diário de estudos |
 | [**python-apps**](https://github.com/AdamGabriel1/python-apps) | 7 projetos em Python: linguagem Flow, agenda, gastos, clima, SQL e estoque |
 
-## 🚀 Projetos em destaque
+### `> ls -la /projetos`
 
 Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-monorepos) e em *Outros repositórios*, logo abaixo.
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**portfolio-2026**](https://adamgabriel1.github.io/portfolio-2026/) | Portfólio pessoal consolidado: projetos, trajetória, certificados e pesquisa, sem build | HTML · CSS · JS |
-| [**ofs-central**](https://adamgabriel1.github.io/ofs-central/) | Central do ecossistema OFS: playground, catálogo de bibliotecas, exercícios Rosetta e relatórios de desempenho | HTML · CSS · JS · WebAssembly |
-| [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | Microsite da pesquisa (PCCT): contexto, metodologia, resultados com gráficos e PDF | HTML · CSS · JS · SVG |
-| [**blog**](https://adamgabriel1.github.io/blog/) | Blog estático sobre IaC, NixOS e DevOps na educação, fiel ao PCCT | HTML · CSS · JS |
-| [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
-| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Instância do template do portfólio, focada nos 365 certificados da DIO | HTML · CSS · JS |
-| [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | Portfólio e catálogo de 641 certificados; hospeda os PDFs linkados pelo portfólio | HTML · CSS · JS |
+| ID | Projeto | Status | O que é | Stack |
+|----|---------|--------|---------|-------|
+| PRJ-001 | [**portfolio-2026**](https://adamgabriel1.github.io/portfolio-2026/) | `ACTIVE` | Portfólio pessoal consolidado: projetos, trajetória, certificados e pesquisa | HTML · CSS · JS |
+| PRJ-002 | [**ofs-central**](https://adamgabriel1.github.io/ofs-central/) | `ACTIVE` | Central do ecossistema OFS: playground, catálogo, exercícios Rosetta e desempenho | HTML · CSS · JS · WASM |
+| PRJ-003 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | `ACTIVE` | Microsite da pesquisa (PCCT): contexto, metodologia, resultados e PDF | HTML · CSS · JS · SVG |
+| PRJ-004 | [**blog**](https://adamgabriel1.github.io/blog/) | `ACTIVE` | Blog estático sobre IaC, NixOS e DevOps na educação | HTML · CSS · JS |
+| PRJ-005 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | `ACTIVE` | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
+| PRJ-006 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | `ACTIVE` | Instância do template do portfólio, focada nos 365 certificados da DIO | HTML · CSS · JS |
+| PRJ-007 | [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | `ACTIVE` | Portfólio e catálogo de 641 certificados; hospeda os PDFs linkados | HTML · CSS · JS |
 
 <details>
 <summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
@@ -191,7 +191,7 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 
 ---
 
-## 🧪 Linguagem OFS (Obsidian Fault Script)
+### `> ofs --ecosistema`
 
 Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibliotecas, verificadores e ferramentas de teste.
 
@@ -224,7 +224,7 @@ Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibl
 
 ---
 
-## 📊 Estatísticas GitHub
+### `> stats --operator`
 
 <div align="center">
 
@@ -232,7 +232,7 @@ Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibl
 
 </div>
 
-## 📈 Contribuições
+### `> git log --graph`
 
 <div align="center">
 
@@ -246,7 +246,7 @@ Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibl
 
 ---
 
-## 🐧 Meu Setup
+### `> sysinfo --node 001`
 
 ```bash
 OS:      CachyOS x86_64 (base Arch)
@@ -259,12 +259,12 @@ Pacotes: pacman (AUR com paru/yay)
 
 ---
 
-## 🌐 Conecte-se Comigo
+### `> relay --connect`
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
 
 </div>
 
@@ -280,7 +280,7 @@ Pacotes: pacman (AUR com paru/yay)
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=58A6FF&style=flat-square&label=Visualizações+do+Perfil)
+![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=8B5CF6&style=flat-square&label=Visualizações+do+Perfil)
 
 ⭐ **Dê uma estrela nos meus repositórios se achá-los úteis!** ⭐
 
