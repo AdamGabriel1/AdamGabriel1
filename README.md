@@ -8,7 +8,7 @@
 
 **`Construindo o futuro, um commit de cada vez`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=58A6FF&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
 
 **Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-2026/) · [Central OFS](https://adamgabriel1.github.io/ofs-central/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
 
@@ -264,7 +264,7 @@ Pacotes: pacman (AUR com paru/yay)
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=00FF00&style=flat-square&label=Visualizações+do+Perfil)
+![Profile Views](https://komarev.com/ghpvc/?username=AdamGabriel1&color=58A6FF&style=flat-square&label=Visualizações+do+Perfil)
 
 ⭐ **Dê uma estrela nos meus repositórios se achá-los úteis!** ⭐
 
