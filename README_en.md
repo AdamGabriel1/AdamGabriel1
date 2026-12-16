@@ -10,7 +10,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Hello,+World!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;I+love+Linux+and+Open+Source;Full+Stack+development+is+my+passion;I+use+Arch,+btw!+%F0%9F%90%A7;Let's+build+something+amazing+together!)](https://readme-typing-svg.demolab.com)
 
-**My sites:** [Portfolio](https://adamgabriel1.github.io/portfolio-completo/) · [Blog](https://adamgabriel1.github.io/blog/) (in Portuguese) · [Research microsite](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Certificate catalog](https://adamgabriel1.github.io/portfolio-completo/)
+**My sites:** [Portfolio](https://adamgabriel1.github.io/portfolio/) · [Blog](https://adamgabriel1.github.io/blog/) (in Portuguese) · [Research microsite](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Certificates](https://adamgabriel1.github.io/portfolio/certificados.html)
 
 [🇧🇷 Versão em português](./README.md)
 
@@ -157,8 +157,7 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | Research microsite (PCCT): context, methodology, results with charts and PDF | HTML · CSS · JS · SVG |
 | [**blog**](https://adamgabriel1.github.io/blog/) | Static blog on IaC, NixOS and DevOps in education, faithful to the PCCT | HTML · CSS · JS |
 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | NixOS + Flakes lab infrastructure (PCCT Appendix A) | NixOS · Nix · Bash |
-| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Next.js site with the 365 DIO certificates and the trail projects | Next.js · TypeScript |
-| [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | Portfolio and catalog of 641 certificates; hosts the PDFs linked by the portfolio | HTML · CSS · JS |
+| [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio and certificate catalog (DIO, Courses and School) · [site](https://adamgabriel1.github.io/portfolio/) | HTML · CSS · JS |
 
 <details>
 <summary>📦 <strong>Other repositories</strong> (beyond the showcase)</summary>

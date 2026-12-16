@@ -20,10 +20,10 @@
   <a href="#-conecte-se-comigo">🌐 Contato</a>
 </p>
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio/)
 [![Central OFS](https://img.shields.io/badge/Central_OFS-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/ofs-central/)
 [![Blog](https://img.shields.io/badge/Blog-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/blog/)
-[![Certificados](https://img.shields.io/badge/Certificados-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
+[![Certificados](https://img.shields.io/badge/Certificados-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio/certificados.html)
 
 [🇺🇸 English version](./README_en.md)
 
@@ -169,13 +169,11 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 
 | ID | Projeto | Status | O que é | Stack |
 |----|---------|--------|---------|-------|
-| PRJ-001 | [**portfolio-2026**](https://adamgabriel1.github.io/portfolio-2026/) | `ACTIVE` | Portfólio pessoal consolidado: projetos, trajetória, certificados e pesquisa | HTML · CSS · JS |
+| PRJ-001 | [**portfolio**](https://adamgabriel1.github.io/portfolio/) | `ACTIVE` | Portfólio pessoal e catálogo de certificados (DIO, Cursos e Escola): projetos, trajetória e pesquisa | HTML · CSS · JS |
 | PRJ-002 | [**ofs-central**](https://adamgabriel1.github.io/ofs-central/) | `ACTIVE` | Central do ecossistema OFS: playground, catálogo, exercícios Rosetta e desempenho | HTML · CSS · JS · WASM |
 | PRJ-003 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | `ACTIVE` | Microsite da pesquisa (PCCT): contexto, metodologia, resultados e PDF | HTML · CSS · JS · SVG |
 | PRJ-004 | [**blog**](https://adamgabriel1.github.io/blog/) | `ACTIVE` | Blog estático sobre IaC, NixOS e DevOps na educação | HTML · CSS · JS |
 | PRJ-005 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | `ACTIVE` | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
-| PRJ-006 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | `ACTIVE` | Site Next.js com os 365 certificados da DIO e os projetos das trilhas | Next.js · TypeScript |
-| PRJ-007 | [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | `ACTIVE` | Portfólio e catálogo de 641 certificados; hospeda os PDFs linkados | HTML · CSS · JS |
 
 <details>
 <summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
@@ -264,7 +262,7 @@ Pacotes: pacman (AUR com paru/yay)
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio-2026/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white)](https://adamgabriel1.github.io/portfolio/)
 
 </div>
 
