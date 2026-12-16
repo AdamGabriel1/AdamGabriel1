@@ -10,7 +10,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+Mundo!+%F0%9F%91%8B;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+C%C3%B3digo+Aberto;Desenvolvimento+FullStack+%C3%A9+minha+paix%C3%A3o;Eu+uso+Arch,+btw!+%F0%9F%90%A7;Vamos+construir+algo+incr%C3%ADvel+juntos!)](https://readme-typing-svg.demolab.com)
 
-**Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-completo/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
+**Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-2026/) · [Central OFS](https://adamgabriel1.github.io/ofs-central/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
 
 [🇺🇸 English version](./README_en.md)
 
@@ -154,6 +154,8 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**portfolio-2026**](https://adamgabriel1.github.io/portfolio-2026/) | Portfólio pessoal consolidado: projetos, trajetória, certificados e pesquisa, sem build | HTML · CSS · JS |
+| [**ofs-central**](https://adamgabriel1.github.io/ofs-central/) | Central do ecossistema OFS: playground, catálogo de bibliotecas, exercícios Rosetta e relatórios de desempenho | HTML · CSS · JS · WebAssembly |
 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | Microsite da pesquisa (PCCT): contexto, metodologia, resultados com gráficos e PDF | HTML · CSS · JS · SVG |
 | [**blog**](https://adamgabriel1.github.io/blog/) | Blog estático sobre IaC, NixOS e DevOps na educação, fiel ao PCCT | HTML · CSS · JS |
 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
@@ -180,6 +182,7 @@ Desenvolvo a linguagem **OFS** e o ecossistema em volta dela: runtime, IDE, bibl
 
 | Repositório | O que é |
 |---|---|
+| [**ofs-central**](https://adamgabriel1.github.io/ofs-central/) | Central do ecossistema: playground no navegador, catálogo de bibliotecas, exercícios Rosetta e histórico de desempenho |
 | [**ofs-libs**](https://github.com/AdamGabriel1/ofs-libs) | Bibliotecas comunitárias, distribuídas pelo gerenciador Quarry |
 | [**ofsplay**](https://github.com/AdamGabriel1/ofsplay) | Projeto da linguagem OFS (Apache-2.0) |
 | [**ofs-verify**](https://github.com/AdamGabriel1/ofs-verify) | Runner que executa as suítes de todos os projetos OFS e gera relatório |
