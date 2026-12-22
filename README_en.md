@@ -182,24 +182,23 @@ I contribute to the **OFS** language (Obsidian Fault Script) and build projects 
 | [**ofs-libs**](https://github.com/AdamGabriel1/ofs-libs) | Community libraries, distributed through the Quarry package manager |
 | [**ofsplay**](https://github.com/AdamGabriel1/ofsplay) | OFS language project (Apache-2.0) |
 | [**ofs-verify**](https://github.com/AdamGabriel1/ofs-verify) | Runner that executes the test suites of all OFS projects and produces a report |
-| [**ofs-language**](https://github.com/AdamGabriel1/ofs-language) | TextMate grammar with tests and samples |
 | [**ofs-ide-bundle**](https://github.com/AdamGabriel1/ofs-ide-bundle) | OFS extension for VS Code and VSCodium |
-| [**py2ofs**](https://github.com/AdamGabriel1/py2ofs) | Python-to-OFS translator |
+| [**py2ofs**](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas/py2ofs) | Python-to-OFS translator |
 
 <details>
 <summary>📦 <strong>All OFS repositories</strong></summary>
 
 [ofs-sandbox](https://github.com/AdamGabriel1/ofs-sandbox) — isolated runner with time, memory and network limits ·
-[ofs-release-check](https://github.com/AdamGabriel1/ofs-release-check) — release verifier ·
-[ofs-proptest-shrink](https://github.com/AdamGabriel1/ofs-proptest-shrink) — property testing with shrinking ·
-[ofs-logging](https://github.com/AdamGabriel1/ofs-logging) — structured logging ·
+[ofs-release-check](https://github.com/AdamGabriel1/ofs-verify/tree/main/release) — release verifier ·
+[ofs-proptest-shrink](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/proptest) — property testing with shrinking ·
+[ofs-logging](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/log) — structured logging ·
 [ofs-workbench](https://github.com/AdamGabriel1/ofs-workbench) — benchmarks, browser editor and a 2D engine ·
 [ofsweb](https://github.com/AdamGabriel1/ofsweb) — HTTP microframework ·
-[ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-rosetta-solutions) — Rosetta Code exercise solutions ·
-[ofsbench](https://github.com/AdamGabriel1/ofsbench) — OFS language project ·
-[ofsdap](https://github.com/AdamGabriel1/ofsdap) — OFS language project ·
-[lumina-parser](https://github.com/AdamGabriel1/lumina-parser) — Lumina language parser, written in OFS ·
-[lumina-lex-vm](https://github.com/AdamGabriel1/lumina-lex-vm) — Lumina lexer and stack VM, in OFS
+[ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-workbench/tree/main/exemplos/rosetta) — Rosetta Code exercise solutions ·
+[ofsbench](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsbench) — OFS language project ·
+[ofsdap](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsdap) — OFS language project ·
+[lumina-parser](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/lumina) — Lumina language parser, written in OFS ·
+[lumina-lex-vm](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/lumina) — Lumina lexer and stack VM, in OFS
 
 </details>
 
