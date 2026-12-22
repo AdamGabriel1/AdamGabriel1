@@ -194,6 +194,10 @@ I contribute to the **OFS** language (Obsidian Fault Script) and build projects 
 [ofs-logging](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/log) — structured logging ·
 [ofs-workbench](https://github.com/AdamGabriel1/ofs-workbench) — benchmarks, browser editor and a 2D engine ·
 [ofsweb](https://github.com/AdamGabriel1/ofsweb) — HTTP microframework ·
+[blog-ofs](https://github.com/AdamGabriel1/blog-ofs) — blog and wiki in OFS, with login, history and search ·
+[encurtador-ofs](https://github.com/AdamGabriel1/encurtador-ofs) — link shortener in OFS, with SQLite and hit counting ·
+[financas-ofs](https://github.com/AdamGabriel1/financas-ofs) — terminal personal finance: OFX/CSV into SQLite, summarized by category ·
+[gerador-blog-ofs](https://github.com/AdamGabriel1/gerador-blog-ofs) — static blog generator from Markdown, written in OFS ·
 [ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-workbench/tree/main/exemplos/rosetta) — Rosetta Code exercise solutions ·
 [ofsbench](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsbench) — OFS language project ·
 [ofsdap](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsdap) — OFS language project ·
