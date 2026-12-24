@@ -174,10 +174,28 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 | PRJ-003 | [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | `ACTIVE` | Microsite da pesquisa (PCCT): contexto, metodologia, resultados e PDF | HTML · CSS · JS · SVG |
 | PRJ-004 | [**blog**](https://adamgabriel1.github.io/blog/) | `ACTIVE` | Blog estático sobre IaC, NixOS e DevOps na educação | HTML · CSS · JS |
 | PRJ-005 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | `ACTIVE` | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
+| PRJ-006 | [**caixa-de-ferramentas**](https://adamgabriel1.github.io/caixa-de-ferramentas/) | `ACTIVE` | Ferramentas de imagem, PDF e texto no navegador, sem enviar dados | React · TypeScript · PWA |
+| PRJ-007 | [**maues-em-dados**](https://adamgabriel1.github.io/maues-em-dados/) | `ACTIVE` | Painel com dados públicos de Maués (AM): escolas desde 2007 | React · TypeScript · Python |
+| PRJ-008 | [**maues-no-tempo**](https://adamgabriel1.github.io/maues-no-tempo/) | `ACTIVE` | Linha do tempo da história de Maués, com fontes (rascunho) | React · TypeScript |
+| PRJ-009 | [**sistema-solar**](https://adamgabriel1.github.io/sistema-solar/) | `ACTIVE` | Portfólio 3D: os repositórios viram planetas | JavaScript · Three.js |
+| PRJ-010 | [**biblioteca-fullstack**](https://adamgabriel1.github.io/biblioteca-fullstack/) | `ACTIVE` | Biblioteca fullstack com API e painel | TypeScript · React |
 
 <details>
 <summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
 
+[rsh](https://github.com/AdamGabriel1/rsh) — shell para Linux em Rust ·
+[polyenv](https://github.com/AdamGabriel1/polyenv) — ambientes por projeto para várias linguagens ·
+[sqlplay](https://github.com/AdamGabriel1/sqlplay) — playground de SQL no navegador ·
+[minidb](https://github.com/AdamGabriel1/minidb) — banco embarcado em Go ·
+[edgegate](https://github.com/AdamGabriel1/edgegate) — proxy reverso em Go ·
+[netprobe](https://github.com/AdamGabriel1/netprobe) — monitor de disponibilidade ·
+[apiscope](https://github.com/AdamGabriel1/apiscope) — cliente de APIs REST ·
+[gosearch-fts](https://github.com/AdamGabriel1/gosearch-fts) — busca full-text local ·
+[gopulse-jobs](https://github.com/AdamGabriel1/gopulse-jobs) — fila e scheduler de jobs ·
+[mdforge](https://github.com/AdamGabriel1/mdforge) — notas Markdown no terminal ·
+[rv32emu](https://github.com/AdamGabriel1/rv32emu) — emulador RISC-V ·
+[SecretVault](https://github.com/AdamGabriel1/SecretVault) — cofre de segredos em C# ·
+[DocIndexPipeline](https://github.com/AdamGabriel1/DocIndexPipeline) — busca de documentos em C# ·
 [Lumina](https://github.com/AdamGabriel1/Lumina) — linguagem de sistemas com backend LLVM ·
 [Forge](https://github.com/AdamGabriel1/Forge) — linter/formatter para Python ·
 [aether-core](https://github.com/AdamGabriel1/aether-core) — núcleo em C com ABI estável ·

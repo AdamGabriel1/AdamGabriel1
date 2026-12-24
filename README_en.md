@@ -158,10 +158,28 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 | [**blog**](https://adamgabriel1.github.io/blog/) | Static blog on IaC, NixOS and DevOps in education, faithful to the PCCT | HTML · CSS · JS |
 | [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | NixOS + Flakes lab infrastructure (PCCT Appendix A) | NixOS · Nix · Bash |
 | [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio and certificate catalog (DIO, Courses and School) · [site](https://adamgabriel1.github.io/portfolio/) | HTML · CSS · JS |
+| [**caixa-de-ferramentas**](https://adamgabriel1.github.io/caixa-de-ferramentas/) | Image, PDF and text tools in the browser; no data leaves the device | React · TypeScript · PWA |
+| [**maues-em-dados**](https://adamgabriel1.github.io/maues-em-dados/) | Dashboard of public data about Maués (AM): schools since 2007 | React · TypeScript · Python |
+| [**maues-no-tempo**](https://adamgabriel1.github.io/maues-no-tempo/) | Timeline of Maués history with sources (draft) | React · TypeScript |
+| [**sistema-solar**](https://adamgabriel1.github.io/sistema-solar/) | 3D portfolio: repositories as planets | JavaScript · Three.js |
+| [**biblioteca-fullstack**](https://adamgabriel1.github.io/biblioteca-fullstack/) | Fullstack library with API and dashboard | TypeScript · React |
 
 <details>
 <summary>📦 <strong>Other repositories</strong> (beyond the showcase)</summary>
 
+[rsh](https://github.com/AdamGabriel1/rsh) — Linux shell in Rust ·
+[polyenv](https://github.com/AdamGabriel1/polyenv) — per-project environments for many languages ·
+[sqlplay](https://github.com/AdamGabriel1/sqlplay) — in-browser SQL playground ·
+[minidb](https://github.com/AdamGabriel1/minidb) — embedded database in Go ·
+[edgegate](https://github.com/AdamGabriel1/edgegate) — reverse proxy in Go ·
+[netprobe](https://github.com/AdamGabriel1/netprobe) — uptime monitor ·
+[apiscope](https://github.com/AdamGabriel1/apiscope) — REST API client ·
+[gosearch-fts](https://github.com/AdamGabriel1/gosearch-fts) — local full-text search ·
+[gopulse-jobs](https://github.com/AdamGabriel1/gopulse-jobs) — job queue and scheduler ·
+[mdforge](https://github.com/AdamGabriel1/mdforge) — terminal Markdown notes ·
+[rv32emu](https://github.com/AdamGabriel1/rv32emu) — RISC-V emulator ·
+[SecretVault](https://github.com/AdamGabriel1/SecretVault) — secrets vault in C# ·
+[DocIndexPipeline](https://github.com/AdamGabriel1/DocIndexPipeline) — document search in C# ·
 [Lumina](https://github.com/AdamGabriel1/Lumina) — systems language with an LLVM backend ·
 [Forge](https://github.com/AdamGabriel1/Forge) — Python linter/formatter ·
 [aether-core](https://github.com/AdamGabriel1/aether-core) — stable-ABI C core ·
