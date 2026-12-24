@@ -180,6 +180,8 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 | PRJ-009 | [**sistema-solar**](https://adamgabriel1.github.io/sistema-solar/) | `ACTIVE` | Portfólio 3D: os repositórios viram planetas | JavaScript · Three.js |
 | PRJ-010 | [**biblioteca-fullstack**](https://adamgabriel1.github.io/biblioteca-fullstack/) | `ACTIVE` | Biblioteca fullstack com API e painel | TypeScript · React |
 | PRJ-011 | [**central-xtreinos**](https://adamgabriel1.github.io/central-xtreinos/) | `ACTIVE` | Resultados e rankings dos xtreinos da Underground e da Devils | React · TypeScript |
+| PRJ-012 | [**ofsplay**](https://adamgabriel1.github.io/ofsplay/) | `ACTIVE` | Aprenda e rode a linguagem OFS no navegador, com 10 aulas em camadas de rocha. | JavaScript · WebAssembly |
+| PRJ-013 | [**rv32emu**](https://adamgabriel1.github.io/rv32emu/) | `ACTIVE` | CPU de caixinha: um processador RISC-V tocado como caixinha de música, passo a passo. | Go · WebAssembly |
 
 <details>
 <summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
@@ -194,7 +196,6 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 [gosearch-fts](https://github.com/AdamGabriel1/gosearch-fts) — busca full-text local ·
 [gopulse-jobs](https://github.com/AdamGabriel1/gopulse-jobs) — fila e scheduler de jobs ·
 [mdforge](https://github.com/AdamGabriel1/mdforge) — notas Markdown no terminal ·
-[rv32emu](https://github.com/AdamGabriel1/rv32emu) — emulador RISC-V ·
 [SecretVault](https://github.com/AdamGabriel1/SecretVault) — cofre de segredos em C# ·
 [DocIndexPipeline](https://github.com/AdamGabriel1/DocIndexPipeline) — busca de documentos em C# ·
 [Lumina](https://github.com/AdamGabriel1/Lumina) — linguagem de sistemas com backend LLVM ·
@@ -215,7 +216,6 @@ Contribuo com a linguagem **OFS** (Obsidian Fault Script) e desenvolvo projetos 
 |---|---|
 | [**ofs-central**](https://adamgabriel1.github.io/ofs-central/) | Central do ecossistema: playground no navegador, catálogo de bibliotecas, exercícios Rosetta e histórico de desempenho |
 | [**ofs-libs**](https://github.com/AdamGabriel1/ofs-libs) | Bibliotecas comunitárias, distribuídas pelo gerenciador Quarry |
-| [**ofsplay**](https://github.com/AdamGabriel1/ofsplay) | Projeto da linguagem OFS (Apache-2.0) |
 | [**ofs-verify**](https://github.com/AdamGabriel1/ofs-verify) | Runner que executa as suítes de todos os projetos OFS e gera relatório |
 | [**ofs-ide-bundle**](https://github.com/AdamGabriel1/ofs-ide-bundle) | Extensão OFS para VS Code e VSCodium |
 | [**py2ofs**](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas/py2ofs) | Tradutor de Python para OFS |
