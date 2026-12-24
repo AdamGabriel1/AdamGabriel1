@@ -163,6 +163,7 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 | [**maues-no-tempo**](https://adamgabriel1.github.io/maues-no-tempo/) | Timeline of Maués history with sources (draft) | React · TypeScript |
 | [**sistema-solar**](https://adamgabriel1.github.io/sistema-solar/) | 3D portfolio: repositories as planets | JavaScript · Three.js |
 | [**biblioteca-fullstack**](https://adamgabriel1.github.io/biblioteca-fullstack/) | Fullstack library with API and dashboard | TypeScript · React |
+| [**central-xtreinos**](https://adamgabriel1.github.io/central-xtreinos/) | Results and rankings for the Underground and Devils training sessions | React · TypeScript |
 
 <details>
 <summary>📦 <strong>Other repositories</strong> (beyond the showcase)</summary>
@@ -183,7 +184,6 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 [Lumina](https://github.com/AdamGabriel1/Lumina) — systems language with an LLVM backend ·
 [Forge](https://github.com/AdamGabriel1/Forge) — Python linter/formatter ·
 [aether-core](https://github.com/AdamGabriel1/aether-core) — stable-ABI C core ·
-[xtreino-ugd](https://github.com/AdamGabriel1/xtreino-ugd) — training sessions and rankings site ·
 [bloco-de-notas](https://github.com/AdamGabriel1/bloco-de-notas) — Android notes app ·
 [rust-system-monitor](https://github.com/AdamGabriel1/rust-system-monitor) — GTK4 system monitor
 

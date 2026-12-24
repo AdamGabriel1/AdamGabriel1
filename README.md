@@ -179,6 +179,7 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 | PRJ-008 | [**maues-no-tempo**](https://adamgabriel1.github.io/maues-no-tempo/) | `ACTIVE` | Linha do tempo da história de Maués, com fontes (rascunho) | React · TypeScript |
 | PRJ-009 | [**sistema-solar**](https://adamgabriel1.github.io/sistema-solar/) | `ACTIVE` | Portfólio 3D: os repositórios viram planetas | JavaScript · Three.js |
 | PRJ-010 | [**biblioteca-fullstack**](https://adamgabriel1.github.io/biblioteca-fullstack/) | `ACTIVE` | Biblioteca fullstack com API e painel | TypeScript · React |
+| PRJ-011 | [**central-xtreinos**](https://adamgabriel1.github.io/central-xtreinos/) | `ACTIVE` | Resultados e rankings dos xtreinos da Underground e da Devils | React · TypeScript |
 
 <details>
 <summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
@@ -199,7 +200,6 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 [Lumina](https://github.com/AdamGabriel1/Lumina) — linguagem de sistemas com backend LLVM ·
 [Forge](https://github.com/AdamGabriel1/Forge) — linter/formatter para Python ·
 [aether-core](https://github.com/AdamGabriel1/aether-core) — núcleo em C com ABI estável ·
-[xtreino-ugd](https://github.com/AdamGabriel1/xtreino-ugd) — site de xtreinos e rankings ·
 [bloco-de-notas](https://github.com/AdamGabriel1/bloco-de-notas) — app Android de notas ·
 [rust-system-monitor](https://github.com/AdamGabriel1/rust-system-monitor) — monitor de sistema em GTK4
 
