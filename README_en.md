@@ -199,26 +199,26 @@ I contribute to the **OFS** language (Obsidian Fault Script) and build projects 
 | Repository | What it is |
 |---|---|
 | [**ofs-libs**](https://github.com/AdamGabriel1/ofs-libs) | Community libraries, distributed through the Quarry package manager |
-| [**ofs-verify**](https://github.com/AdamGabriel1/ofs-verify) | Runner that executes the test suites of all OFS projects and produces a report |
-| [**ofs-ide-bundle**](https://github.com/AdamGabriel1/ofs-ide-bundle) | OFS extension for VS Code and VSCodium |
-| [**py2ofs**](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas/py2ofs) | Python-to-OFS translator |
+| [**ofs-verify**](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/verify) | Runner that executes the test suites of all OFS projects and produces a report |
+| [**ofs-ide-bundle**](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ide-bundle) | OFS extension for VS Code and VSCodium |
+| [**py2ofs**](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas/py2ofs) | Python-to-OFS translator |
 
 <details>
 <summary>📦 <strong>All OFS repositories</strong></summary>
 
-[ofs-sandbox](https://github.com/AdamGabriel1/ofs-sandbox) — isolated runner with time, memory and network limits ·
-[ofs-release-check](https://github.com/AdamGabriel1/ofs-verify/tree/main/release) — release verifier ·
+[ofs-sandbox](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/sandbox) — isolated runner with time, memory and network limits ·
+[ofs-release-check](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/verify/release) — release verifier ·
 [ofs-proptest-shrink](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/proptest) — property testing with shrinking ·
 [ofs-logging](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/log) — structured logging ·
-[ofs-workbench](https://github.com/AdamGabriel1/ofs-workbench) — benchmarks, browser editor and a 2D engine ·
-[ofsweb](https://github.com/AdamGabriel1/ofsweb) — HTTP microframework ·
-[blog-ofs](https://github.com/AdamGabriel1/blog-ofs) — blog and wiki in OFS, with login, history and search ·
-[encurtador-ofs](https://github.com/AdamGabriel1/encurtador-ofs) — link shortener in OFS, with SQLite and hit counting ·
-[financas-ofs](https://github.com/AdamGabriel1/financas-ofs) — terminal personal finance: OFX/CSV into SQLite, summarized by category ·
-[gerador-blog-ofs](https://github.com/AdamGabriel1/gerador-blog-ofs) — static blog generator from Markdown, written in OFS ·
-[ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-workbench/tree/main/exemplos/rosetta) — Rosetta Code exercise solutions ·
-[ofsbench](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsbench) — OFS language project ·
-[ofsdap](https://github.com/AdamGabriel1/ofs-workbench/tree/main/ferramentas-node/ofsdap) — OFS language project ·
+[ofs-ferramentas](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench) — benchmarks, browser editor and a 2D engine ·
+[ofsweb](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/ofsweb) — HTTP microframework ·
+[blog-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/blog) — blog and wiki in OFS, with login, history and search ·
+[encurtador-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/encurtador) — link shortener in OFS, with SQLite and hit counting ·
+[financas-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/financas) — terminal personal finance: OFX/CSV into SQLite, summarized by category ·
+[gerador-blog-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/gerador-blog) — static blog generator from Markdown, written in OFS ·
+[ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/exemplos/rosetta) — Rosetta Code exercise solutions ·
+[ofsbench](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsbench) — OFS language project ·
+[ofsdap](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsdap) — OFS language project ·
 [lumina-parser](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/lumina) — Lumina language parser, written in OFS ·
 [lumina-lex-vm](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/lumina) — Lumina lexer and stack VM, in OFS
 
