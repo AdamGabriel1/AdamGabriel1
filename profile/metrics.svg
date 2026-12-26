@@ -23,7 +23,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                             </svg>
-                            Followed by 2 users
+                            Followed by 3 users
                         </div>
                     </section>
                     <section>
@@ -35,7 +35,7 @@
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 52 repositories
+                            Contributed to 39 repositories
                         </div>
                     </section>
                 </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            4013 Commits
+                            3891 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -145,7 +145,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            51 Repositories
+                            38 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -171,7 +171,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
                                     </svg>
-                                    226 MB used
+                                    268 MB used
                                 </div>
                             </section>
                             <section>
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="366.0405142286304" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="366.0405142286304" y="0" width="250.8157819211985" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="616.8562961498288" y="0" width="84.1954620735225" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="701.0517582233514" y="0" width="77.53275239775512" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="778.5845106211065" y="0" width="45.325467717391184" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="823.9099783384977" y="0" width="38.507576191338174" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="862.4175545298358" y="0" width="31.635961579017184" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="894.0535161088529" y="0" width="25.94648389114695" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="370.9514671773427" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="370.9514671773427" y="0" width="252.18610411569674" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="623.1375712930394" y="0" width="85.28865725093262" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="708.426228543972" y="0" width="78.57296429837471" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="786.9991928423467" y="0" width="46.41657177266323" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="833.41576461501" y="0" width="39.02420997228216" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="872.4399745872921" y="0" width="31.541727340443646" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="903.9817019277357" y="0" width="16.01829807226418" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -238,7 +238,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>39.79%</div>
+                                <div>40.32%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -249,7 +249,7 @@
                                 Go
                             </div>
                             <small>
-                                <div>4.93%</div>
+                                <div>5.05%</div>
                             </small>
                         </div>
                     </section>
@@ -262,7 +262,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>27.26%</div>
+                                <div>27.41%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -273,7 +273,7 @@
                                 Rust
                             </div>
                             <small>
-                                <div>4.19%</div>
+                                <div>4.24%</div>
                             </small>
                         </div>
                     </section>
@@ -286,7 +286,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>9.15%</div>
+                                <div>9.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -297,7 +297,7 @@
                                 CSS
                             </div>
                             <small>
-                                <div>3.44%</div>
+                                <div>3.43%</div>
                             </small>
                         </div>
                     </section>
@@ -310,18 +310,18 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>8.43%</div>
+                                <div>8.54%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#7355dd" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                C#
+                                Shell
                             </div>
                             <small>
-                                <div>2.82%</div>
+                                <div>1.74%</div>
                             </small>
                         </div>
                     </section>
@@ -346,10 +346,11 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    2 followers
+                    3 followers
                 </h2>
                 <div class="row">
                     <section class="people">
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABAUCBgcD/8QAKRAAAQMDAwMCBwAAAAAAAAAAAQIDBAAFEQYTIRIxYRRRIzJBcYGx4f/EABcBAAMBAAAAAAAAAAAAAAAAAAACBAP/xAAcEQEBAAICAwAAAAAAAAAAAAABAAIREiETI1H/2gAMAwEAAhEDEQA/AC5z7Kieh1B+xrLb7qi4O3Bxm2jbbHAykEk5/lHM6otV0niNF3txecFScD90LYU2t5y57TgkOJcDm6ckJznj8YqJx8Zurx9jqnpnUb9wW7HnNYkNjr4GMinwjT3xuNNL6D24pTpViEme6+hTRkJwC2DyEg5zjzmrhqjVDlhnMxWmWVoWyHckH6kj38U6/JLApu3aZq/RSFuLQSA728cULbrxMt0hbkVzHWMKB7EeahOUVOc0GlfwenCfm745qkNndiunqZs3yaxdFz4rmy+oYOBnj25q2P61hXVDDl+gKdltNhkKZX0JKASRxnvyaz9Heuie1DgMcm//2Q==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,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" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABQYHAgMI/8QAKhAAAgEDAwEGBwAAAAAAAAAAAQIDAAQRBRIxEwYHISJBcRRCUWGRocH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAgAD/8QAHxEAAgICAQUAAAAAAAAAAAAAAQMAAgQREgUTITFB/9oADAMBAAIRAxEAPwDnpqIxQSwnZNZXAcYyRGfzxQ5QWIA5PgKrWiXN1psq3p1SFtJjSNeiRhgfAE8e9dFqDPcHlvKgNDcmsc0Z6gdTGU9CKybepIUpgfanXvKs7iezbUZrm1lhkmU2oiXDdIqc7jj64qdo0u3y8VDKcDqbGv36cxN2lL1NTs1PDzIP2KdL3QZ7u5uFR/h7dm+UkZB5pJsZGhvraRD5lmGM+9WaxiWa4RZMkUhFeXiF6i0qIsIL7Q6MYuw0pLu5Ux9MMck4OP6aQYIbqGMKo2jnGKpfePI0VpZ2sZ2wswyo9cUlKxxzU5gAvoQmC61kkn6dz//Z" width="28" height="28" alt="" />
                     </section>
@@ -370,7 +371,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 25 Dec 2026, 23:17:13 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 26 Dec 2026, 00:37:52 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
