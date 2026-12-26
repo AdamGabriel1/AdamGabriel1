@@ -170,20 +170,20 @@ These are the projects currently online. The rest are in [Monorepos](#-monorepos
 <details>
 <summary>📦 <strong>Other repositories</strong> (beyond the showcase)</summary>
 
-[rsh](https://github.com/AdamGabriel1/rsh) — Linux shell in Rust ·
-[polyenv](https://github.com/AdamGabriel1/polyenv) — per-project environments for many languages ·
+[rsh](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/rsh) — Linux shell in Rust ·
+[polyenv](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/polyenv) — per-project environments for many languages ·
 [sqlplay](https://github.com/AdamGabriel1/sqlplay) — in-browser SQL playground ·
 [minidb](https://github.com/AdamGabriel1/minidb) — embedded database in Go ·
-[edgegate](https://github.com/AdamGabriel1/edgegate) — reverse proxy in Go ·
-[netprobe](https://github.com/AdamGabriel1/netprobe) — uptime monitor ·
-[apiscope](https://github.com/AdamGabriel1/apiscope) — REST API client ·
-[gosearch-fts](https://github.com/AdamGabriel1/gosearch-fts) — local full-text search ·
-[gopulse-jobs](https://github.com/AdamGabriel1/gopulse-jobs) — job queue and scheduler ·
-[mdforge](https://github.com/AdamGabriel1/mdforge) — terminal Markdown notes ·
-[SecretVault](https://github.com/AdamGabriel1/SecretVault) — secrets vault in C# ·
-[DocIndexPipeline](https://github.com/AdamGabriel1/DocIndexPipeline) — document search in C# ·
+[edgegate](https://github.com/AdamGabriel1/go-web-services/tree/main/edgegate) — reverse proxy in Go ·
+[netprobe](https://github.com/AdamGabriel1/go-web-services/tree/main/netprobe) — uptime monitor ·
+[apiscope](https://github.com/AdamGabriel1/go-devtools/tree/main/apiscope) — REST API client ·
+[gosearch-fts](https://github.com/AdamGabriel1/go-devtools/tree/main/gosearch-fts) — local full-text search ·
+[gopulse-jobs](https://github.com/AdamGabriel1/go-web-services/tree/main/gopulse-jobs) — job queue and scheduler ·
+[mdforge](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/mdforge) — terminal Markdown notes ·
+[SecretVault](https://github.com/AdamGabriel1/dotnet-apps/tree/main/SecretVault) — secrets vault in C# ·
+[DocIndexPipeline](https://github.com/AdamGabriel1/dotnet-apps/tree/main/DocIndexPipeline) — document search in C# ·
 [Lumina](https://github.com/AdamGabriel1/Lumina) — systems language with an LLVM backend ·
-[Forge](https://github.com/AdamGabriel1/Forge) — Python linter/formatter ·
+[Forge](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/Forge) — Python linter/formatter ·
 [aether-core](https://github.com/AdamGabriel1/aether-core) — stable-ABI C core ·
 [bloco-de-notas](https://github.com/AdamGabriel1/bloco-de-notas) — Android notes app ·
 [rust-system-monitor](https://github.com/AdamGabriel1/rust-system-monitor) — GTK4 system monitor
@@ -212,10 +212,10 @@ I contribute to the **OFS** language (Obsidian Fault Script) and build projects 
 [ofs-logging](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/log) — structured logging ·
 [ofs-ferramentas](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench) — benchmarks, browser editor and a 2D engine ·
 [ofsweb](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/ofsweb) — HTTP microframework ·
-[blog-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/blog) — blog and wiki in OFS, with login, history and search ·
-[encurtador-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/encurtador) — link shortener in OFS, with SQLite and hit counting ·
-[financas-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/financas) — terminal personal finance: OFX/CSV into SQLite, summarized by category ·
-[gerador-blog-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/gerador-blog) — static blog generator from Markdown, written in OFS ·
+[blog-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/blog) — blog and wiki in OFS, with login, history and search ·
+[encurtador-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/encurtador) — link shortener in OFS, with SQLite and hit counting ·
+[financas-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/financas) — terminal personal finance: OFX/CSV into SQLite, summarized by category ·
+[gerador-blog-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/gerador-blog) — static blog generator from Markdown, written in OFS ·
 [ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/exemplos/rosetta) — Rosetta Code exercise solutions ·
 [ofsbench](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsbench) — OFS language project ·
 [ofsdap](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsdap) — OFS language project ·

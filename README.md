@@ -186,20 +186,20 @@ Estes são os projetos que estão no ar hoje. Os demais estão em [Monorepos](#-
 <details>
 <summary>📦 <strong>Outros repositórios</strong> (além da vitrine)</summary>
 
-[rsh](https://github.com/AdamGabriel1/rsh) — shell para Linux em Rust ·
-[polyenv](https://github.com/AdamGabriel1/polyenv) — ambientes por projeto para várias linguagens ·
+[rsh](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/rsh) — shell para Linux em Rust ·
+[polyenv](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/polyenv) — ambientes por projeto para várias linguagens ·
 [sqlplay](https://github.com/AdamGabriel1/sqlplay) — playground de SQL no navegador ·
 [minidb](https://github.com/AdamGabriel1/minidb) — banco embarcado em Go ·
-[edgegate](https://github.com/AdamGabriel1/edgegate) — proxy reverso em Go ·
-[netprobe](https://github.com/AdamGabriel1/netprobe) — monitor de disponibilidade ·
-[apiscope](https://github.com/AdamGabriel1/apiscope) — cliente de APIs REST ·
-[gosearch-fts](https://github.com/AdamGabriel1/gosearch-fts) — busca full-text local ·
-[gopulse-jobs](https://github.com/AdamGabriel1/gopulse-jobs) — fila e scheduler de jobs ·
-[mdforge](https://github.com/AdamGabriel1/mdforge) — notas Markdown no terminal ·
-[SecretVault](https://github.com/AdamGabriel1/SecretVault) — cofre de segredos em C# ·
-[DocIndexPipeline](https://github.com/AdamGabriel1/DocIndexPipeline) — busca de documentos em C# ·
+[edgegate](https://github.com/AdamGabriel1/go-web-services/tree/main/edgegate) — proxy reverso em Go ·
+[netprobe](https://github.com/AdamGabriel1/go-web-services/tree/main/netprobe) — monitor de disponibilidade ·
+[apiscope](https://github.com/AdamGabriel1/go-devtools/tree/main/apiscope) — cliente de APIs REST ·
+[gosearch-fts](https://github.com/AdamGabriel1/go-devtools/tree/main/gosearch-fts) — busca full-text local ·
+[gopulse-jobs](https://github.com/AdamGabriel1/go-web-services/tree/main/gopulse-jobs) — fila e scheduler de jobs ·
+[mdforge](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/mdforge) — notas Markdown no terminal ·
+[SecretVault](https://github.com/AdamGabriel1/dotnet-apps/tree/main/SecretVault) — cofre de segredos em C# ·
+[DocIndexPipeline](https://github.com/AdamGabriel1/dotnet-apps/tree/main/DocIndexPipeline) — busca de documentos em C# ·
 [Lumina](https://github.com/AdamGabriel1/Lumina) — linguagem de sistemas com backend LLVM ·
-[Forge](https://github.com/AdamGabriel1/Forge) — linter/formatter para Python ·
+[Forge](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/Forge) — linter/formatter para Python ·
 [aether-core](https://github.com/AdamGabriel1/aether-core) — núcleo em C com ABI estável ·
 [bloco-de-notas](https://github.com/AdamGabriel1/bloco-de-notas) — app Android de notas ·
 [rust-system-monitor](https://github.com/AdamGabriel1/rust-system-monitor) — monitor de sistema em GTK4
@@ -229,10 +229,10 @@ Contribuo com a linguagem **OFS** (Obsidian Fault Script) e desenvolvo projetos 
 [ofs-logging](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/log) — logging estruturado ·
 [ofs-ferramentas](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench) — benchmark, editor no navegador e motor 2D ·
 [ofsweb](https://github.com/AdamGabriel1/ofs-libs/tree/main/pacotes/ofsweb) — microframework HTTP ·
-[blog-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/blog) — Blog e wiki em OFS, com login, histórico e busca ·
-[encurtador-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/encurtador) — Encurtador de links em OFS, com SQLite e contagem de acessos ·
-[financas-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/financas) — Finanças pessoais no terminal: OFX/CSV para SQLite e resumo por categoria ·
-[gerador-blog-ofs](https://github.com/AdamGabriel1/ofs-apps/tree/main/gerador-blog) — Gerador de blog estático a partir de Markdown, em OFS ·
+[blog-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/blog) — Blog e wiki em OFS, com login, histórico e busca ·
+[encurtador-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/encurtador) — Encurtador de links em OFS, com SQLite e contagem de acessos ·
+[financas-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/financas) — Finanças pessoais no terminal: OFX/CSV para SQLite e resumo por categoria ·
+[gerador-blog-ofs](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/ofs-apps/gerador-blog) — Gerador de blog estático a partir de Markdown, em OFS ·
 [ofs-rosetta-solutions](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/exemplos/rosetta) — soluções de exercícios Rosetta Code ·
 [ofsbench](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsbench) — projeto da linguagem OFS ·
 [ofsdap](https://github.com/AdamGabriel1/ofs-ferramentas/tree/main/workbench/ferramentas-node/ofsdap) — projeto da linguagem OFS ·
